@@ -1,4 +1,45 @@
 
+function modifyAllocationForm() {
+        const form = document.querySelector('form[name="game_type_selection"]');
+            if(form){
+            const select = form.querySelector('select[name="game_type_id"]');
+            const option = select.querySelector('option[value="1"]');
+            option.textContent = 'Default (Two-Round Voting)';
+            var optionToRemove = document.querySelector('option[value="2"]');
+            if (optionToRemove) {
+              optionToRemove.style.display = 'none';
+            }
+            const h3 = form.querySelector('h3');
+            h3.textContent = 'This is your game mode:';
+            }
+}
+
+function changeOpponentSelectionDescription() {
+            const opponentSelectionDescription = document.getElementById("opponent_selection_description_window");
+            if (opponentSelectionDescription) {
+            opponentSelectionDescription.innerHTML = '<p><strong>Use the default method of deciding the winner in the Brazilian presidential election.</strong></p><p>In the Brazilian presidential election system, the candidates are elected via a two-round system. If no candidate got over 50% of the vote in the first round, the first and second place advance towards a second round.<br><br>To this day, Fernando Henrique Cardoso is the only person to win in the first round.</p>';
+            }
+}
+
+let changesInProgress = false;
+let masterObserver = new MutationObserver(masterFunction);
+function masterFunction() {
+        if (changesInProgress) return;
+        changesInProgress = true;
+        masterObserver.disconnect();
+
+        // Call all the functions here
+        modifyAllocationForm();
+        changeOpponentSelectionDescription();
+
+        // Re-observe the document
+        changesInProgress = false;
+        masterObserver.observe(document.body, { childList: true, subtree: true });
+}
+masterObserver.observe(document.body, { childList: true, subtree: true });
+
+
+  
     campaignTrail_temp.modBoxTheme = {
       "header_color": "#d8453e",
       "header_text_color": "#ffffff",
@@ -91,14 +132,14 @@
                 "first_name": "Luiz Inácio",
                 "last_name": "Lula da Silva",
                 "election": 9,
-                "party": "Labour",
-                "state": "Holborn and St Pancras",
+                "party": "PT",
+                "state": "São Paulo",
                 "priority": 1,
-                "description": "<p>Keir Starmer is, by all means, a nobody. His politics are as bland as possible, his ideals seem to be whatever will give him power, his promises are all a ruse, and him? He is the face of no movement, no charisma, and no charm, but he won, and he won big. Keir was the solution, the man who would rid the nation of Corbyn’s spirit of failure and got the machine up and running again. <br><br>Even then, Keir persists. He reminds himself of Blair and Major, of how the former inherited a disaster from the latter, only to turn Britain around and make it shine on the global stage once again. But he always remembers that he is not Blair. Blair had some stability; Blair had the EU. He has neither. Alas, this toolmaker's son must figure out a way to fix this broken mess, or be forgotten to the whims of history. He just needs to <span style=\"color: #d8453e;\"><b>change.</b></span></p>",
+                "description": "<p>Luiz Inácio Lula da Silva, the country personified. From the hinterlands of Pernambuco to the ABC Paulista to Brasilia, he has changed as the country needed him to change. Lula is more than man for some and less than human for others. The corrupt, the inept, the illiterate, the people's sovereign, the voice of the poor, the reformer—whatever he is, he is president once more.<br><br>He's more than a president at this point. He's become a symbol of the PT, for better or worse. The successors failed: Dilma had to carry the heavy burden of being his choice and, in her weakest moment, was taken out of office by the same powers that forbade Lula from getting the chair in '89. Now it's his time once more and no man will be daring enough to remove the people from power once more.</p>",
                 "color_hex": "#d8453e",
                 "secondary_color_hex": null,
                 "is_active": 1,
-                "image_url": "https://files.catbox.moe/ypqxjx.png",
+                "image_url": "https://file.garden/axRfJYEQnHvb1n8I/image.psd(38).png",
                 "electoral_victory_message": "This guy wins!",
                 "electoral_loss_message": "This guy loses!",
                 "no_electoral_majority_message": "We all win?",
@@ -118,8 +159,8 @@
                 "state": "Hell",
                 "priority": 3,
                 "description": "'",
-                "color_hex": "#c9b34c",
-                "secondary_color_hex": "#c9b34c",
+                "color_hex": "#353386",
+                "secondary_color_hex": "#332486",
                 "is_active": 0,
                 "image_url": "'",
                 "electoral_victory_message": "'",
@@ -183,18 +224,18 @@
                 "first_name": "Geraldo",
                 "last_name": "Alckmin",
                 "election": 9,
-                "party": "Labour",
-                "state": "Ashton-under-Lyne",
+                "party": "PSB",
+                "state": "São Paulo",
                 "priority": 1,
                 "description": "<p>Put description here</p>",
                 "color_hex": "#c9b34c",
                 "secondary_color_hex": null,
                 "is_active": 0,
-                "image_url": "https://files.catbox.moe/pusiv9.png",
+                "image_url": "https://file.garden/axRfJYEQnHvb1n8I/image.psd(38)(1).png",
                 "electoral_victory_message": "This guy wins!",
                 "electoral_loss_message": "This guy loses!",
                 "no_electoral_majority_message": "We all win?",
-                "description_as_running_mate": "<p>If you ask the tabloids of Britain, Angela Rayner is a disgusting creature from the sewers who pretends to be pretty to earn votes. If you ask the average Labour voter, you might get a more sympathetic response, they might call her an intelligent former trade unionist, or maybe they might say she's the left-ish weight that Keir needed. But if you ask Angela, she's just someone doing her job. <br><br>In a land where the rights of minorities are being eroded every day by both parties, Angela stands, although we do not know how firm, against it. Britain does not know if she will ever need to become Prime Minister. If she wishes to, however, is another story.</p>",
+                "description_as_running_mate": "<p>Unexpected and bizarre. No one could ever foresee the chain of events that led Lula's most fervorous opponent to become his closest ally. Geraldo Alckmin is a man past his prime and his party. An aging <i>tucano</i> who, in his monumental defeat by Jair Bolsonaro, was isolated and alone. He had São Paulo, but he no longer had the country. <br><br>But now, he has been rejuvenated, his soul has come back to his body, all thanks to the man he bitterly fought over the presidency in 2006. While Lula is supposed to talk with the people, Geraldo provides the moderating force, the market talks. There's a problem, however: is the old enemy trustworthy? In the world of realpolitik, one can never be so sure.</p>",
                 "candidate_score": 1,
                 "running_mate": true
             }
@@ -351,9 +392,9 @@
 
     $(".container")[0].style.backgroundColor = "#d8453e";
 
-    document.getElementById("header").src = "https://file.garden/axRfJYEQnHvb1n8I/LULAHEADEr";
+    document.getElementById("header").src = "https://file.garden/axRfJYEQnHvb1n8I/Novo_Projeto.png";
 
-    document.body.background = "https://file.garden/axRfJYEQnHvb1n8I/BG(1).png";
+    document.body.background = "https://file.garden/axRfJYEQnHvb1n8I/New%20Project(3).png";
 
     document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#d8453e!important;}</style>";
 
@@ -364,19 +405,20 @@
 
       // The songs.
       const SONGS_DATA = [
+        { title: "Brasil", artist: "Cazuza", coverLink: "https://cdn-images.dzcdn.net/images/cover/b3421c83bafa3634fa7ce3475cb895e0/1900x1900-000000-80-0-0.jpg", videoIds: ["kCUZr_K8et8", "Cw4yJjBkJLg"] },
         { title: "Na Hora do Almoço", artist: "Belchior", coverLink: "https://i.scdn.co/image/ab67616d0000b273f6849c011fec1433bf4a0003", videoIds: ["Bm2Eg2X4kZA", "w2fId0psDmg"] },
         { title: "Jesus Cristo", artist: "Maria Bethânia", coverLink: "https://i.scdn.co/image/ab67616d0000b2730e8e800d44e2f453d47474d6", videoIds: ["BBlKyj1XL-8", "XHW1n6zEf1A"] },
         { title: "Réu Confesso", artist: "Tim Maia", coverLink: "https://i.scdn.co/image/ab67616d0000b273c5ba65ef4043539374a3de16", videoIds: ["DET4QHe66c8", "E2v823MxHds"] },
         { title: "Maria, Maria", artist: "Elis Regina", coverLink: "https://i.scdn.co/image/ab67616d0000b2736c478a7442fbce2cb88dd4c3", videoIds: ["yfzhwgHmqHY", "EQBUWEpkY3c"] },
          { title: "Cálice", artist: "Chico Buarque", coverLink: "https://i.scdn.co/image/ab67616d0000b273175c5e58d396b45c4f637deb", videoIds: ["9y2xB90A0CY", "RzlniinsBeY"] },
          { title: "A Coisa Mais Linda Que Existe", artist: "Gal Costa", coverLink: "https://i.scdn.co/image/ab67616d0000b2738b10fe891bf20a55a10c883f", videoIds: ["9OtvUxlORX4", "EoVfYsCqLQY"] },
-         { title: "Como Nossos Pais", artist: "Belchior", coverLink: "https://upload.wikimedia.org/wikipedia/pt/a/aa/Capa_de_Alucina%C3%A7%C3%A3o.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original", videoIds: ["Rz1pkknd40Y", "BnlhChKEmbE"] },
-         { title: "Velha Roupa Colorida", artist: "Elis Regina", coverLink: "https://cdn-images.dzcdn.net/images/cover/53c9663906e4f43f64a2c20da2854b12/0x1900-000000-80-0-0.jpg", videoIds: ["Dv6IkNTfOro", "cdBVX68j-sk"] },
+         { title: "Como Nossos Pais", artist: "Elis Regina", coverLink: "https://cdn-images.dzcdn.net/images/cover/53c9663906e4f43f64a2c20da2854b12/0x1900-000000-80-0-0.jpg", videoIds: ["pmY-TIOjQJ4", "yFPwqTep1Rc"] },
+         { title: "Divina Comédia Humana", artist: "Belchior", coverLink: "https://i.scdn.co/image/ab67616d0000b273d061206583f9a5bf99369070", videoIds: ["NqBxlNxYR4I", "YwRptNhp7Jw"] },
          { title: "Poema", artist: "Ney Matogrosso", coverLink: "https://i.scdn.co/image/ab67616d0000b2735d434ed03b5d058b5cce87f7", videoIds: ["yFZzgR1luRk", "BmwMJSdCtag"] },
          { title: "Flor de Lis", artist: "Djavan", coverLink: "https://i.scdn.co/image/ab67616d0000b273304316f0bcf51b8ab6632cae", videoIds: ["A0ueq_sTy00", "k55L6LGS_Ns"] },
           { title: "Balada do Louco", artist: "Os Mutantes", coverLink: "https://i.scdn.co/image/ab67616d0000b2738ca048d1b50af5d465c62459", videoIds: ["Mk6SwHu56Rs", "4SJ8PDtiRLA"] },
-           { title: "O dia em que a Terra parou", artist: "Raul Seixas", coverLink: "https://static.wixstatic.com/media/a7f161_52d29dc2ff98439c8267afc8c1de4c6e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg", videoIds: ["H8zbYY41Vus", "k55L6LGS_Ns"] },
-         { title: "Brasil", artist: "Cazuza", coverLink: "https://cdn-images.dzcdn.net/images/cover/b3421c83bafa3634fa7ce3475cb895e0/1900x1900-000000-80-0-0.jpg", videoIds: ["kCUZr_K8et8", "Cw4yJjBkJLg"] }
+           { title: "O dia em que a Terra parou", artist: "Raul Seixas", coverLink: "https://static.wixstatic.com/media/a7f161_52d29dc2ff98439c8267afc8c1de4c6e~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg", videoIds: ["H8zbYY41Vus", "k55L6LGS_Ns"] }
+         
 
       ];
       
@@ -2728,180 +2770,6 @@
       "image" : "https://files.catbox.moe/az60h7.png",
       "description" : "Win without caving to Nigel",
       "cannotBeCheated" : true
-      },
-
-      "Bad Keir" : {
-      "image" : "https://files.catbox.moe/dynwjj.png",
-      "description" : "Become one with Reform",
-      "cannotBeCheated" : true
-      },
-
-      "Lovable Landslide" : {
-      "image" : "https://files.catbox.moe/fejcpc.png",
-      "description" : "Get 450 seats",
-      "cannotBeCheated" : true
-      },
-
-      "Loveless Loss" : {
-      "image" : "https://files.catbox.moe/kmaqn4.png",
-      "description" : "Sink",
-      "cannotBeCheated" : true
-      },
-
-      "Pretty Little Dead Keirs" : {
-      "image" : "https://files.catbox.moe/gqhdcn.png",
-      "description" : "Get changed",
-      "cannotBeCheated" : true
-      },
-
-      "TERF Island" : {
-      "image" : "https://files.catbox.moe/1mjr8f.png",
-      "description" : "Fuflil J.K. Rowling's dream",
-      "cannotBeCheated" : true
-      },
-
-      "The King In Red" : {
-      "image" : "https://files.catbox.moe/pi2vtf.png",
-      "description" : "Eliminate Reform",
-      "cannotBeCheated" : true
-      },
-
-      "Starmerreich" : {
-      "image" : "https://files.catbox.moe/jxj9fc.png",
-      "description" : "Remake Labour in your image",
-      "cannotBeCheated" : true
-      },
-
-      "Keir the Eighth" : {
-      "image" : "https://files.catbox.moe/xqn6py.png",
-      "description" : "Reform the systems",
-      "cannotBeCheated" : true
-      },
-
-      "Bloody Hell" : {
-        "image" : "https://files.catbox.moe/ba5u9a.png",
-        "description" : "Join Trump in Iran",
-        "cannotBeCheated" : true
-      },
-
-      "Putin, Putout" : {
-        "image" : "https://files.catbox.moe/s67qis.png",
-        "description" : "Keep Ukraine alive",
-        "cannotBeCheated" : true
-      },
-
-      "Hasta la Vista, Bibi" : {
-        "image" : "https://files.catbox.moe/te84xv.png",
-        "description" : "Recognize Palestine",
-        "cannotBeCheated" : true
-      },
-
-      "Despite Everything, It's Still You" : {
-        "image" : "https://files.catbox.moe/e9say6.png",
-        "description" : "Win without sacrificing your principles",
-        "cannotBeCheated" : true
-      },
-
-      "Rachel Leaves" : {
-        "image" : "https://files.catbox.moe/7yk9hs.png",
-        "description" : "Have Reeves leave over the budget",
-        "cannotBeCheated" : true
-      },
-
-      "New New Labour" : {
-        "image" : "https://files.catbox.moe/rw9htm.png",
-        "description" : "Reshuffle your cabinet",
-        "cannotBeCheated" : true
-      },
-
-      "The Queen's Gambit" : {
-        "image" : "https://files.catbox.moe/zhyrp3.png",
-        "description" : "Win as Rayner",
-        "cannotBeCheated" : true
-      },
-
-      "Delayed Victory" : {
-        "image" : "https://files.catbox.moe/jp4010.png",
-        "description" : "Win as Long-Bailey",
-        "cannotBeCheated" : true
-      },
-
-      "Faustian Bargain" : {
-        "image" : "https://files.catbox.moe/cwybpx.png",
-        "description" : "Win as Streeting",
-        "cannotBeCheated" : true
-      },
-
-      "Can't Delay the Inevitable" : {
-        "image" : "https://files.catbox.moe/rnamru.png",
-        "description" : "Win as Burnham",
-        "cannotBeCheated" : true
-      },
-
-      "Apology of Miliband" : {
-        "image" : "https://files.catbox.moe/3atr7r.png",
-        "description" : "Win as Miliband",
-        "cannotBeCheated" : true
-      },
-
-      "Red Tory" : {
-        "image" : "https://files.catbox.moe/j90ryq.png",
-        "description" : "Always compromise with the Conservatives and win",
-        "cannotBeCheated" : true
-      },
-
-      "I'm Still Standing" : {
-        "image" : "https://files.catbox.moe/hxl9ve.png",
-        "description" : "Win, despite the circumstances",
-        "cannotBeCheated" : true
-      },
-
-      "Best Buds" : {
-        "image" : "https://files.catbox.moe/q19x70.png",
-        "description" : "Get Lammy as your deputy",
-        "cannotBeCheated" : true
-      },
-
-      "Icarus" : {
-        "image" : "https://files.catbox.moe/f63l55.png",
-        "description" : "Ensure Burnham doesn't win his seat",
-        "cannotBeCheated" : true
-      },
-
-      "Spoiled" : {
-        "image" : "https://files.catbox.moe/wzvhkk.png",
-        "description" : "Have Your Party split the vote",
-        "cannotBeCheated" : true
-      },
-
-      "Y Ddraig Werdd" : {
-        "image" : "https://files.catbox.moe/l2kunc.png",
-        "description" : "Lose Wales to Plaid Cymru",
-        "cannotBeCheated" : true
-      },
-
-      "Insurgency" : {
-        "image" : "https://files.catbox.moe/iau694.png",
-        "description" : "Have the Greens earn a majority",
-        "cannotBeCheated" : true
-      },
-
-      "Return" : {
-        "image" : "https://files.catbox.moe/d25ost.png",
-        "description" : "Have the Tories earn a majority",
-        "cannotBeCheated" : true
-      },
-
-      "Early Bird" : {
-        "image" : "https://files.catbox.moe/3urtzp.png",
-        "description" : "Have the LibDems earn a majority",
-        "cannotBeCheated" : true
-      },
-
-      "Nightmare" : {
-        "image" : "https://files.catbox.moe/ka6e75.png",
-        "description" : "Have Satan earn a majority",
-        "cannotBeCheated" : true
       },
 
     }
