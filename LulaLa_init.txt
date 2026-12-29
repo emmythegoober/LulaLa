@@ -2762,6 +2762,13 @@ masterObserver.observe(document.body, { childList: true, subtree: true });
           {searchString: "Mauro Cid", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(36)(1).png><br>Judas or Peter, no one is quite certain."},
           {searchString: "Jango", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(36)(2).png><br>Hero and cautionary tale."},
 
+        // Q2
+          {searchString: "Agribusiness", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd.png><br>Slaveowners, but with a fancy lable."},
+          {searchString: "agro boys", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd.png><br>Slaveowners, but with a fancy lable."},
+          {searchString: "BBB people", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/wawa.png><br>The Bullet, Bible, and Bull caucus. Responsible for keeping this nation feudal."},
+          {searchString: "Plano Safra", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(2).png><br>Economic subsidies to farmers. Keeps the economy running."},
+          {searchString: "Fávaro", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(4).png><br>Carlos Fávaro (PSD/MT), Minister of Agriculture. One of the Centrão's guy and a soy boy."},
+          {searchString: "Centrão", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(5).png><br>A miracle of political engineering. The blob of the coronels. The true kingmakers."},
         ];
 
     campaignTrail_temp.achievements = {

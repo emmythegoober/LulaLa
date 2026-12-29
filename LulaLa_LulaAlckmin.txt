@@ -17,7 +17,7 @@ campaignTrail_temp.questions_json = [
         "pk": 369,
         "fields": {
             "priority": 1,
-            "description": "What is your overall strategy for the 2000 campaign?",
+            "description": "Agribusiness has long been considered the country's most important economic sector, even though it employs fewer and fewer people. Large latifundiários have long opposed any attempt at land reform and have always complained that this year's subsidies didn't meet their needs. We all know they usually use this money to maintain power, but we can't do much with the BBB people keeping us in check. The agro people are expecting a new, bulky Plano Safra that goes only to them, but we might have an opportunity to strengthen familiar agriculture with their own Plano Safra. What do you wish to do?",
             "likelihood": 1
         }
     },
@@ -708,7 +708,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3405,
         "fields": {
             "question": 369,
-            "description": "We will emphasize that a vote for Al Gore is a vote for the scandals and liberal policies of the Clinton Administration. We offer a true, conservative alternative to the American people. I will discuss my evangelical Christianity and small-government beliefs."
+            "description": "Familiar agriculture literally feeds this nation, while the agro just keeps stealing land. Get a huge chunk of money allocated to these small farmers."
         }
     },
     {
@@ -716,7 +716,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3406,
         "fields": {
             "question": 369,
-            "description": "It is important to nail down our conservative base by emphasizing tax cuts, my evangelical background, opposition to abortion, a strong defense, and limits to government spending. We will ignore Bill Clinton, but paint Al Gore as out of touch."
+            "description": "We need to be balanced, you know. Get the biggest chunk of the pie to the agro boys, enough to keep them happy, but give a decent size to those who feed us."
         }
     },
     {
@@ -724,15 +724,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3407,
         "fields": {
             "question": 369,
-            "description": "We need to run an attacking campaign against Al Gore. We will expose his misstatements and emphasize that his proposals will squander our budget surplus and greatly increase the size and scope of government."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3408,
-        "fields": {
-            "question": 369,
-            "description": "I will campaign as a conciliatory, moderate conservative. I will emphasize my record as the Governor of Texas, and my support across different groups and parties. We will minimize any talk of budget cuts or overturning existing programs. We will resist the temptation to criticize Bill Clinton."
+            "description": "Do you think I want to get impeached? Get those people all the money they need and give whatever's left to the small farmers."
         }
     },
     {
@@ -4144,36 +4136,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 1031,
-        "fields": {
-            "answer": 3407,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.01
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1032,
-        "fields": {
-            "answer": 3407,
-            "candidate": 77,
-            "affected_candidate": 78,
-            "global_multiplier": -0.0125
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1033,
-        "fields": {
-            "answer": 3408,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.0025
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 1041,
         "fields": {
             "answer": 3464,
@@ -5987,166 +5949,6 @@ campaignTrail_temp.answer_score_issue_json = [
     },
     {
         "model": "campaign_trail.answer_score_issue",
-        "pk": 849,
-        "fields": {
-            "answer": 3405,
-            "issue": 27,
-            "issue_score": -0.625,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 850,
-        "fields": {
-            "answer": 3405,
-            "issue": 28,
-            "issue_score": -0.625,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 851,
-        "fields": {
-            "answer": 3405,
-            "issue": 29,
-            "issue_score": -0.625,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 852,
-        "fields": {
-            "answer": 3405,
-            "issue": 30,
-            "issue_score": -0.625,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 853,
-        "fields": {
-            "answer": 3405,
-            "issue": 31,
-            "issue_score": -0.625,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 854,
-        "fields": {
-            "answer": 3406,
-            "issue": 27,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 855,
-        "fields": {
-            "answer": 3406,
-            "issue": 28,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 856,
-        "fields": {
-            "answer": 3406,
-            "issue": 29,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 857,
-        "fields": {
-            "answer": 3406,
-            "issue": 30,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 858,
-        "fields": {
-            "answer": 3407,
-            "issue": 27,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 859,
-        "fields": {
-            "answer": 3407,
-            "issue": 28,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 860,
-        "fields": {
-            "answer": 3407,
-            "issue": 29,
-            "issue_score": -0.6,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 861,
-        "fields": {
-            "answer": 3408,
-            "issue": 27,
-            "issue_score": -0.25,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 862,
-        "fields": {
-            "answer": 3408,
-            "issue": 28,
-            "issue_score": -0.25,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 863,
-        "fields": {
-            "answer": 3408,
-            "issue": 29,
-            "issue_score": -0.1,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 864,
-        "fields": {
-            "answer": 3408,
-            "issue": 30,
-            "issue_score": -0.33,
-            "issue_importance": 2
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
         "pk": 885,
         "fields": {
             "answer": 3417,
@@ -7525,7 +7327,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 3405,
             "candidate": 77,
-            "answer_feedback": "It is probably a bad idea to run against the record of Bill Clinton, given his popularity. Better to just ignore him and focus on other issues."
+            "answer_feedback": "Fávaro busts into your office: \"Are you stupid?\" The agro boys have started rebelling in the Center-West region, calling for your head on a pike. They cry and bellow about you being a commie and ruining the economy, soon the Centrão parties begin pressuring you into passing some better subsidies. Nothing new under the sun."
         }
     },
     {
@@ -7544,15 +7346,6 @@ campaignTrail_temp.answer_feedback_json = [
             "answer": 3407,
             "candidate": 77,
             "answer_feedback": "It is risky to run an overtly negative campaign after the recent Clinton-Gingrich battles. It might be better to focus on your own plans for government."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 778,
-        "fields": {
-            "answer": 3408,
-            "candidate": 77,
-            "answer_feedback": "This is a good strategy, if the goal is moving past the Clinton years and presenting yourself as an acceptable mainstream leader."
         }
     },
     {
