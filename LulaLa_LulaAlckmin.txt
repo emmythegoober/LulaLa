@@ -26,7 +26,7 @@ campaignTrail_temp.questions_json = [
         "pk": 366,
         "fields": {
             "priority": 1,
-            "description": "What key points will you emphasize as you accept your party's nomination for President of the United States?",
+            "description": "Bolsa Família was \"extinguished\" doing the Bolsonaro era, being substituted with Auxílio Brasil and having its cap raised to six-hundred reais until the election was over. One of your campaign promises was re-naming it back to the old name and keeping the cap at R$ 600. However, some members of Congress have been telling you to keep the expiration date, which would against all your values and promises but allow to get some backing from the right in certain projects. What do you do?",
             "likelihood": 1
         }
     },
@@ -35,7 +35,7 @@ campaignTrail_temp.questions_json = [
         "pk": 343,
         "fields": {
             "priority": 2,
-            "description": "Which of the following best describes your position on the $200 billion surplus that is projected for this year?",
+            "description": "There's a scourge we inherited from Temer: the New Fiscal Framework, or, as we prefer it, the PEC of Death. Thankfully, most of it has been repealed by a 2022 PEC. The spending cap made it impossible for Brazil to grow, at all. However, the new PEC requires an <i>arcabouço fiscal</i>, a way to limit our expenditures. According to the new law, you must keep expenses' growth between 0.5% and 2.5%, as to not cause another recession. It's wildly unpopular with the left who say it will sabotage your campaign plans, but Haddad keeps saying there really is no other way. What do you do?",
             "likelihood": 1
         }
     },
@@ -227,42 +227,87 @@ campaignTrail_temp.questions_json = [
             "description": "Where will you make the final stop(s) of your campaign before the voting begins?",
             "likelihood": 1
         }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13085,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13086,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13087,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13088,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13089,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13090,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13091,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13092,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13093,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13094,
+        "fields": {
+            "description": "put description here"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13123,
+        "fields": {
+            "description": "dummy"
+        }
     }
 ];
 
 campaignTrail_temp.answers_json = [
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3310,
-        "fields": {
-            "question": 343,
-            "description": "We should enact tax cuts to return this money to the American people. My plan will reduce the burden for all Americans who currently pay income tax."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3311,
-        "fields": {
-            "question": 343,
-            "description": "We should try to keep things as they are. The economy has been unusually good the past few years, and we already have a large federal debt to pay down."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3312,
-        "fields": {
-            "question": 343,
-            "description": "We need to expand benefits for Social Security, Medicare, and Medicaid. We can use the surplus as well as defense cuts to balance these increases."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3313,
-        "fields": {
-            "question": 343,
-            "description": "I would prefer to see us allocate this money to new and existing government programs so that all Americans can share in our prosperity."
-        }
-    },
     {
         "model": "campaign_trail.answer",
         "pk": 3314,
@@ -676,31 +721,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3393,
         "fields": {
             "question": 366,
-            "description": "After eight years of scandals and excesses from the Clinton Administration, I will return this country to its rightful principles -- small government, clean moral conduct, and the freedom of the people."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3394,
-        "fields": {
-            "question": 366,
-            "description": "I will ask the American people if they really want to vote for a third term of Bill Clinton, and remind them that I am the true conservative alternative. I will remind them of Al Gore's campaign finance violations and frequent misrepresentations to the American people."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3395,
-        "fields": {
-            "question": 366,
-            "description": "Conservatism doesn't mean anger and divisiveness. I will govern as a sensible, pragmatic conservative and pass reforms that are broadly acceptable to the American people. I will return a part of our historic surplus to all of our hard-working families who pay taxes."
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 3396,
-        "fields": {
-            "question": 366,
-            "description": "As President, I will work with Republicans and Democrats to advocate for programs that all Americans can approve of. We need to move past the divisiveness of recent years and strengthen our economy, Social Security, education, and Medicare. I would prefer to return some of the budget surplus to the people, but I am willing to compromise to get things done."
+            "description": "The poorest people of this country cannot be allowed to... suffer with a cut in the only help they get. Keep the cap and rename it, the right can cry how much it wants."
         }
     },
     {
@@ -949,6 +970,126 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 393,
             "description": "What happened today is a symptom of years of Bolsonaro's rule, and we must attack the problem at its very core. Get the STF to look into who was funding all this.\n"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13103,
+        "fields": {
+            "question": 366,
+            "description": "This country cannot be allowed to stagnate due to some congressmen who gets thousands upon thousands of reais of government money every day. Keep the cap forever and actually start looking into cutting these congressmen inflated assistance to help pay for it. "
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13105,
+        "fields": {
+            "question": 366,
+            "description": "Are you insane? I'm not sinking the cap. We're actually going to raise it with inflation, make it work well. If the people suffer, we sink."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13107,
+        "fields": {
+            "question": 366,
+            "description": "Sure, whatever. Let the cap expire and blame the right for doing so. It's better to hurt them on the long run."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13109,
+        "fields": {
+            "question": 343,
+            "description": "Well, we must keep it it going. There's nothing we can really do with Congress at our throats. Tell Haddad to let it pass."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13110,
+        "fields": {
+            "question": 343,
+            "description": "I've been talking with Erika and the rest of the PSOL about this. It's a disgrace, we must stop it at all costs... get them rallied up."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13111,
+        "fields": {
+            "question": 343,
+            "description": "We should let it pass, otherwise Congress will try killing us. However, we can probably raise the ceiling a bit... get it a bit up and all that."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13124,
+        "fields": {
+            "question": 13123,
+            "description": "I've been talking with Erika and the rest of the PSOL about this. It's a disgrace, we must stop it at all costs... get them rallied up."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13143,
+        "fields": {
+            "question": 13085,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13144,
+        "fields": {
+            "question": 13086,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13145,
+        "fields": {
+            "question": 13087,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13146,
+        "fields": {
+            "question": 13088,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13147,
+        "fields": {
+            "question": 13089,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13149,
+        "fields": {
+            "question": 13090,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13150,
+        "fields": {
+            "question": 13091,
+            "description": "New answer option"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13151,
+        "fields": {
+            "question": 13092,
+            "description": "New answer option"
         }
     }
 ];
@@ -4086,56 +4227,6 @@ campaignTrail_temp.candidate_state_multiplier_json = [
 campaignTrail_temp.answer_score_global_json = [
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 1016,
-        "fields": {
-            "answer": 3394,
-            "candidate": 77,
-            "affected_candidate": 78,
-            "global_multiplier": -0.0025
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1017,
-        "fields": {
-            "answer": 3395,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.01
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1018,
-        "fields": {
-            "answer": 3395,
-            "candidate": 77,
-            "affected_candidate": 80,
-            "global_multiplier": 0.4
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1019,
-        "fields": {
-            "answer": 3396,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.025
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1020,
-        "fields": {
-            "answer": 3396,
-            "candidate": 77,
-            "affected_candidate": 80,
-            "global_multiplier": 0.75
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 1041,
         "fields": {
             "answer": 3464,
@@ -4352,46 +4443,6 @@ campaignTrail_temp.answer_score_global_json = [
             "candidate": 77,
             "affected_candidate": 77,
             "global_multiplier": -0.002
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1118,
-        "fields": {
-            "answer": 3312,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.05
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1119,
-        "fields": {
-            "answer": 3312,
-            "candidate": 77,
-            "affected_candidate": 80,
-            "global_multiplier": 1.5
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1120,
-        "fields": {
-            "answer": 3313,
-            "candidate": 77,
-            "affected_candidate": 77,
-            "global_multiplier": -0.05
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1121,
-        "fields": {
-            "answer": 3313,
-            "candidate": 77,
-            "affected_candidate": 80,
-            "global_multiplier": 1.5
         }
     },
     {
@@ -4652,26 +4703,6 @@ campaignTrail_temp.answer_score_global_json = [
             "candidate": 77,
             "affected_candidate": 77,
             "global_multiplier": -0.0125
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1161,
-        "fields": {
-            "answer": 3310,
-            "candidate": 78,
-            "affected_candidate": 78,
-            "global_multiplier": -0.0125
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1162,
-        "fields": {
-            "answer": 3310,
-            "candidate": 78,
-            "affected_candidate": 79,
-            "global_multiplier": 0.04
         }
     },
     {
@@ -5132,46 +5163,6 @@ campaignTrail_temp.answer_score_global_json = [
             "candidate": 78,
             "affected_candidate": 79,
             "global_multiplier": 0.06
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1229,
-        "fields": {
-            "answer": 3310,
-            "candidate": 79,
-            "affected_candidate": 78,
-            "global_multiplier": 0.008
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1230,
-        "fields": {
-            "answer": 3310,
-            "candidate": 79,
-            "affected_candidate": 79,
-            "global_multiplier": -0.25
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1231,
-        "fields": {
-            "answer": 3311,
-            "candidate": 79,
-            "affected_candidate": 78,
-            "global_multiplier": 0.004
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1232,
-        "fields": {
-            "answer": 3311,
-            "candidate": 79,
-            "affected_candidate": 79,
-            "global_multiplier": -0.15
         }
     },
     {
@@ -5656,26 +5647,6 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 1313,
-        "fields": {
-            "answer": 3312,
-            "candidate": 78,
-            "affected_candidate": 78,
-            "global_multiplier": 0.005
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
-        "pk": 1314,
-        "fields": {
-            "answer": 3312,
-            "candidate": 78,
-            "affected_candidate": 79,
-            "global_multiplier": -0.05
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 1315,
         "fields": {
             "answer": 3317,
@@ -5757,196 +5728,6 @@ campaignTrail_temp.answer_score_global_json = [
 ];
 
 campaignTrail_temp.answer_score_issue_json = [
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 810,
-        "fields": {
-            "answer": 3393,
-            "issue": 27,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 811,
-        "fields": {
-            "answer": 3393,
-            "issue": 28,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 812,
-        "fields": {
-            "answer": 3393,
-            "issue": 29,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 813,
-        "fields": {
-            "answer": 3393,
-            "issue": 30,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 814,
-        "fields": {
-            "answer": 3393,
-            "issue": 31,
-            "issue_score": -0.045,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 815,
-        "fields": {
-            "answer": 3394,
-            "issue": 27,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 816,
-        "fields": {
-            "answer": 3394,
-            "issue": 28,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 817,
-        "fields": {
-            "answer": 3394,
-            "issue": 29,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 818,
-        "fields": {
-            "answer": 3394,
-            "issue": 30,
-            "issue_score": -0.625,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 819,
-        "fields": {
-            "answer": 3394,
-            "issue": 31,
-            "issue_score": -0.7,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 820,
-        "fields": {
-            "answer": 3395,
-            "issue": 27,
-            "issue_score": -0.45,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 821,
-        "fields": {
-            "answer": 3395,
-            "issue": 28,
-            "issue_score": -0.4,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 822,
-        "fields": {
-            "answer": 3395,
-            "issue": 29,
-            "issue_score": -0.15,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 823,
-        "fields": {
-            "answer": 3395,
-            "issue": 30,
-            "issue_score": -0.3,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 824,
-        "fields": {
-            "answer": 3396,
-            "issue": 27,
-            "issue_score": -0.15,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 825,
-        "fields": {
-            "answer": 3396,
-            "issue": 28,
-            "issue_score": 0,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 826,
-        "fields": {
-            "answer": 3396,
-            "issue": 29,
-            "issue_score": 0,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 827,
-        "fields": {
-            "answer": 3396,
-            "issue": 30,
-            "issue_score": -0.15,
-            "issue_importance": 3
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 828,
-        "fields": {
-            "answer": 3396,
-            "issue": 31,
-            "issue_score": -0.05,
-            "issue_importance": 3
-        }
-    },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 885,
@@ -6379,106 +6160,6 @@ campaignTrail_temp.answer_score_issue_json = [
     },
     {
         "model": "campaign_trail.answer_score_issue",
-        "pk": 993,
-        "fields": {
-            "answer": 3310,
-            "issue": 27,
-            "issue_score": -0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 994,
-        "fields": {
-            "answer": 3311,
-            "issue": 27,
-            "issue_score": 0,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 995,
-        "fields": {
-            "answer": 3311,
-            "issue": 28,
-            "issue_score": 0,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 996,
-        "fields": {
-            "answer": 3312,
-            "issue": 27,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 997,
-        "fields": {
-            "answer": 3312,
-            "issue": 28,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 998,
-        "fields": {
-            "answer": 3312,
-            "issue": 29,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 999,
-        "fields": {
-            "answer": 3312,
-            "issue": 30,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 1000,
-        "fields": {
-            "answer": 3313,
-            "issue": 27,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 1001,
-        "fields": {
-            "answer": 3313,
-            "issue": 28,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
-        "pk": 1002,
-        "fields": {
-            "answer": 3313,
-            "issue": 29,
-            "issue_score": 0.55,
-            "issue_importance": 1
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_issue",
         "pk": 1003,
         "fields": {
             "answer": 3314,
@@ -6862,42 +6543,6 @@ campaignTrail_temp.answer_score_issue_json = [
 campaignTrail_temp.answer_score_state_json = [];
 
 campaignTrail_temp.answer_feedback_json = [
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 708,
-        "fields": {
-            "answer": 3310,
-            "candidate": 77,
-            "answer_feedback": "This is a good, conservative answer that will motivate your base. As always, make sure you find the right balance between getting your troops out and appealing to undecided voters."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 709,
-        "fields": {
-            "answer": 3311,
-            "candidate": 77,
-            "answer_feedback": "This is a good, mainstream answer. As always, make sure you balance the need to win moderates against the desires of your core supporters."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 710,
-        "fields": {
-            "answer": 3312,
-            "candidate": 77,
-            "answer_feedback": "You're certainly getting attention in the news for this stance, but it is not a mainstream position in your party. Perhaps this will establish you as an independent thinker..."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 711,
-        "fields": {
-            "answer": 3313,
-            "candidate": 77,
-            "answer_feedback": "You're certainly getting attention in the news for this stance, but it is not a mainstream position in your party. Perhaps this will establish you as an independent thinker..."
-        }
-    },
     {
         "model": "campaign_trail.answer_feedback",
         "pk": 712,
@@ -7296,33 +6941,6 @@ campaignTrail_temp.answer_feedback_json = [
     },
     {
         "model": "campaign_trail.answer_feedback",
-        "pk": 772,
-        "fields": {
-            "answer": 3394,
-            "candidate": 77,
-            "answer_feedback": "Americans generally have a decent opinion of Bill Clinton and Al Gore, and your answer might not fit the times that well. However, it will definitely motivate your conservative base."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 773,
-        "fields": {
-            "answer": 3395,
-            "candidate": 77,
-            "answer_feedback": "This is a theme that will establish you as a moderate, mainstream conservative. To run a national campaign against a popular Administration, this might be the right tone to strike. "
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 774,
-        "fields": {
-            "answer": 3396,
-            "candidate": 77,
-            "answer_feedback": "Americans dislike partisan rancor, but is your speech the answer? What are the details? You also have to worry about alienating conservative supporters."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
         "pk": 775,
         "fields": {
             "answer": 3405,
@@ -7580,24 +7198,6 @@ campaignTrail_temp.answer_feedback_json = [
             "answer": 3483,
             "candidate": 77,
             "answer_feedback": "Interesting answer, though a few people are mumbling about you comparing yourself to Lincoln."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 809,
-        "fields": {
-            "answer": 3310,
-            "candidate": 78,
-            "answer_feedback": "You're certainly getting attention in the news for this stance, but it is not a mainstream position in your party. Perhaps this will establish you as an independent thinker..."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 810,
-        "fields": {
-            "answer": 3313,
-            "candidate": 78,
-            "answer_feedback": "This is a good, liberal answer that will motivate your base. As always, make sure you find the right balance between getting your troops out and appealing to undecided voters."
         }
     },
     {
@@ -7967,33 +7567,6 @@ campaignTrail_temp.answer_feedback_json = [
             "answer": 3389,
             "candidate": 78,
             "answer_feedback": "This is a good, liberal answer that will motivate your base. As always, make sure you find the right balance between getting your troops out and appealing to undecided voters."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 904,
-        "fields": {
-            "answer": 3310,
-            "candidate": 79,
-            "answer_feedback": "What?! The purpose of your candidacy is to provide a solid, left-wing alternative to the two main parties. People are wondering what you meant by taking this stance."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 905,
-        "fields": {
-            "answer": 3311,
-            "candidate": 79,
-            "answer_feedback": "What?! The purpose of your candidacy is to provide a solid, left-wing alternative to the two main parties. People are wondering what you meant by taking this stance."
-        }
-    },
-    {
-        "model": "campaign_trail.answer_feedback",
-        "pk": 906,
-        "fields": {
-            "answer": 3313,
-            "candidate": 79,
-            "answer_feedback": "This is a good, left-wing answer that will motivate your base."
         }
     },
     {
@@ -8427,6 +8000,69 @@ campaignTrail_temp.answer_feedback_json = [
             "candidate": 77,
             "answer_feedback": "The first domino falls: Mauro Cid, aide-de-camp to Jair. Soon, piece by piece, the scheme starts being uncovered. A coup of monumental proportions, a bastardization of the Brazilian political system unseen since the days after Jango's demise. It's the greatest feat that never happened, and the key to Bolsonaro's cell."
         }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13104,
+        "fields": {
+            "answer": 13103,
+            "candidate": 77,
+            "answer_feedback": "Americans generally have a decent opinion of Bill Clinton, and your answer might not fit the times that well. However, it will definitely motivate your conservative base."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13106,
+        "fields": {
+            "answer": 13105,
+            "candidate": 77,
+            "answer_feedback": "Americans generally have a decent opinion of Bill Clinton, and your answer might not fit the times that well. However, it will definitely motivate your conservative base."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13108,
+        "fields": {
+            "answer": 13107,
+            "candidate": 77,
+            "answer_feedback": "The world was made for winners. The banks are winners, the right are winners. The people are not winners, not anymore. You've ensured"
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13112,
+        "fields": {
+            "answer": 13109,
+            "candidate": 77,
+            "answer_feedback": "The PSOL is flabbergasted by your choice to keep it going, saying it's a great shame. To your surprise, even the more left-wing factions of the PT are rebelling, saying you're selling out to the Centrão once again. They don't understand the truth of politics, they don't understand that we can't do everything we want here. They don't get it. They never will."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13113,
+        "fields": {
+            "answer": 13110,
+            "candidate": 77,
+            "answer_feedback": "On the streets, thousands upon thousands of people cry for a better deal. They state the obvious, this would limit our education and health spending. \"Have you forgotten COVID, PL?\" They say, wishing for a negative answer. But the party of the deniers has long forgotten COVID, most of this country has too. The new PEC dies, a martyr to its people."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13118,
+        "fields": {
+            "answer": 13111,
+            "candidate": 77,
+            "answer_feedback": "Haddad tries talking with the Centrão and the PL, but they're like rocks. He tries and tries again, a pitiful attempt to win support from the right. Then, as if God himself had listened to your prayers, enough members of União get behind you to pass a minuscule increase to 2.8%. It's barely anything, but it means they can be negotiated with. You just need to give them what they want."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13125,
+        "fields": {
+            "answer": 13124,
+            "candidate": 77,
+            "answer_feedback": "As thousands upon thousands of people flood the streets of São Paulo, Rio, Belo Horizonte, and Brasília, Congress finds itself quiet. They don't say anything to you anymore, but they haven't voted on the PEC. Then, as if attempting to show their hatred of the people, they pass a new PEC saying that the cap is now at 1.5%.<br><br>But the gavel is stronger than the legislative. The STF stops it dead in its tracks. The law is changed, the ceiling raised to 3%. You won, Luiz. "
+        }
     }
 ];
 
@@ -8571,79 +8207,484 @@ campaignTrail_temp.cyoa = true;
 
     campaignTrail_temp.cyoa = true;
 
-    const ROUND_1_FINAL_QUESTION_INDEX = 28;
+    // =================== DYNAMIC ELECTION NIGHT (DIRECT VOTE) ===================
+    // Based on the dynamic election night script, reworked for a popular vote.
+    // Winners are declared only when mathematically certain, as the TSE does.
+    (function () {
+        const cfg = campaignTrail_temp;
+        const STEP = cfg.en_time_increment ?? 3;      // game minutes per tick
+        const BASE_HOUR = cfg.en_base_hour ?? 15;     // clock hour at time 0 (polls close at 120 = 5 PM)
+        const START = cfg.en_start_time ?? 90;        // 4:30 PM
+        const LAST_COUNT = 495;                       // engine counts everything up to 500
 
-    let isRunoffTriggered = false;
-    let runoffOpponentId = null;
+        window.electionNight = function () {
+            const firstRound = !!cfg.en_first_round;
+            const globalParam = cfg.global_parameter_json[0].fields;
+            const cands = getSortedCands();
+            const stateMap = mapPkToFields(cfg.states_json);
+            const election = PROPS.ELECTIONS.get(String(cfg.election_id));
+            const snapshots = {};
+            const bias = {};
+            let time = START, tickRate = 300, isPaused = false, started = false;
+            let activeAbbr = null, announced = false, verdict = "";
 
-    const originalNextQuestion = nextQuestion;
+            clearTimeout(window.results_timeout);
 
-    nextQuestion = function() {
+            cfg.final_overall_results = cfg.final_state_results[0].result.map(r => ({
+                candidate: r.candidate, electoral_votes: 0, popular_votes: 0
+            }));
 
-    if (campaignTrail_temp.question_number === ROUND_1_FINAL_QUESTION_INDEX && !isRunoffTriggered) {
-        triggerRound1ElectionNight();
-        return false;
-    }
-    return originalNextQuestion();
+            const biggest = Math.max(...cfg.final_state_results.map(st =>
+                st.result.reduce((sum, r) => sum + r.votes, 0)));
+
+            cfg.final_state_results.forEach(st => {
+                const close = stateMap.get(String(st.state)).poll_closing_time;
+                st.total_votes_final = st.result.reduce((sum, r) => sum + r.votes, 0);
+                const ranked = [...st.result].sort((a, b) => b.votes - a.votes);
+                st.final_winner = ranked[0].candidate;
+
+                // bigger states tend to take longer to finish counting
+                const size = Math.sqrt(st.total_votes_final / (biggest || 1));
+                st.result_time = Math.min(LAST_COUNT,
+                    Math.round(close + 90 + size * 180 + Math.random() * 105));
+
+                const roll = Math.random();
+                bias[st.state] = {
+                    candidate: roll < 0.35 && ranked[1] ? ranked[1].candidate : ranked[0].candidate,
+                    strength: roll < 0.35 ? 0.15 + Math.random() * 0.25
+                            : roll < 0.65 ? 0.10 + Math.random() * 0.15 : 0.02,
+                    speed: 0.8 + Math.random() * 0.4,
+                    progress: 0,
+                    stall: 0
+                };
+            });
+            const nationalTotal = cfg.final_state_results.reduce((sum, st) => sum + st.total_votes_final, 0);
+
+            $("#election_night_overlay, #election_night_window").remove();
+            $("#game_window").html(`
+    <div class="game_header">${window.corrr}</div>
+    <div id="main_content_area">
+      <div id="map_container"></div>
+      <div id="menu_container" style="display:flex; flex-direction:column;">
+        <div id="overall_result_container" style="height:auto; flex:0 0 auto; margin-bottom:8px;">
+          <div id="overall_result" style="height:auto; padding-bottom:4px;">
+            <h3>${firstRound ? "FIRST ROUND" : "SECOND ROUND"}</h3>
+            <ul id="top_bar_list"></ul>
+            <p id="progress_text">${clock(time)}<br/>0.0% counted</p>
+          </div>
+        </div>
+        <div id="state_result_container" style="height:auto; flex:1 1 0; min-height:0; overflow-y:auto;">
+          <div id="state_result" style="height:auto; margin:0; padding-bottom:4px;">
+            <h3>STATE RESULTS</h3>
+            <p>Hover or click a state to view live returns.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="map_footer">
+      <button id="pause_play_btn" style="width:80px; font-weight:bold;">PAUSE</button>
+      <label style="font-size:12px; font-weight:bold;">Speed:</label>
+      <select id="speed_selector">
+        <option value="600">Very Slow</option>
+        <option value="400">Slow</option>
+        <option value="300" selected>Default</option>
+        <option value="200">Vanilla</option>
+        <option value="150">Fast</option>
+        <option value="100">Very Fast</option>
+        <option value="0">Instant</option>
+      </select>
+      <button id="final_result_button">Go to Final Results</button>
+    </div>
+    <div class="overlay" id="election_night_overlay"></div>
+    <div class="overlay_window" id="election_night_window">
+      <div class="overlay_window_content" id="election_night_content">
+        <h3>Advisor Feedback</h3>
+        <img src="${election.advisor_url}" width="208" height="128"/>
+        <p>${cfg.ElectionPopup ?? "The votes are being counted."}</p>
+      </div>
+      <div class="overlay_buttons" id="election_night_buttons">
+        <button id="ok_button">OK</button><br>
+      </div>
+    </div>`);
+
+            const blank = () => ({ fill: globalParam.default_map_color_hex, "fill-opacity": cfg.stateOpacity });
+            const initial = {};
+            cfg.states_json.forEach(s => { initial[s.fields.abbr] = blank(); });
+            const hover = (event, data) => { activeAbbr = data.name; sidebar(); };
+            $("#map_container").usmap({
+                stateStyles: { fill: "transparent" },
+                stateHoverStyles: { fill: "transparent" },
+                stateSpecificStyles: initial,
+                stateSpecificHoverStyles: initial,
+                click: hover,
+                mouseover: hover
+            });
+            window.MapLayers?.setupMap(0);
+
+            function schedule(delay) {
+                clearTimeout(window.results_timeout);
+                window.results_timeout = setTimeout(() => { time += STEP; loop(); }, delay);
+            }
+
+            $("#ok_button").click(() => {
+                $("#election_night_overlay, #election_night_window").remove();
+                started = true;
+                if (!isPaused) loop();
+            });
+            $("#pause_play_btn").click(function () {
+                isPaused = !isPaused;
+                $(this).text(isPaused ? "PLAY" : "PAUSE");
+                clearTimeout(window.results_timeout);
+                if (!isPaused && started) loop();
+            });
+            $("#speed_selector").change(function () {
+                tickRate = parseInt($(this).val(), 10);
+                if (tickRate === 0 && !isPaused && started) loop();
+            });
+            // the two-round code swaps this handler out during round one
+            $("#final_result_button").click(() => {
+                clearTimeout(window.results_timeout);
+                $("#map_footer").html("<i>Processing results...</i>");
+                handleFinalResults(500);
+                m();
+            });
+
+            function clock(t) {
+                const total = BASE_HOUR * 60 + t;
+                const h = Math.floor(total / 60) % 24;
+                const min = String(total % 60).padStart(2, "0");
+                return `<b>${h % 12 || 12}:${min} ${h >= 12 ? "PM" : "AM"} BRT</b>`;
+            }
+
+            function snapshot(st, close) {
+                const prev = snapshots[st.state];
+                if (time < close) return { reporting: false, complete: false, counted: 0, votes: [] };
+
+                const b = bias[st.state];
+                const complete = time >= st.result_time;
+                let progress = complete ? 1 : Math.pow((time - close) / (st.result_time - close), b.speed);
+
+                // occasional stalls, followed by a batch dump
+                if (!complete) {
+                    if (b.stall > 0) {
+                        b.stall--;
+                        progress = b.progress;
+                    } else if (Math.random() < 0.15 && progress < 0.95) {
+                        b.stall = 3 + Math.floor(Math.random() * 8);
+                        progress = b.progress;
+                    }
+                }
+                b.progress = progress;
+
+                const decay = Math.pow(1 - progress, 2);
+                const shares = st.result.map(r => {
+                    if (r.votes <= 0) return 0;
+                    let share = r.votes / st.total_votes_final;
+                    if (!complete) {
+                        if (r.candidate === b.candidate) share += b.strength * decay;
+                        share += (Math.random() - 0.5) * 0.05 * decay;
+                    }
+                    return Math.max(0, share);
+                });
+                const shareSum = shares.reduce((a, c) => a + c, 0) || 1;
+                const target = st.total_votes_final * progress;
+
+                // counts never drop, and never exceed the final figure
+                const votes = st.result.map((r, i) => {
+                    if (complete) return { candidate: r.candidate, count: r.votes };
+                    const before = prev?.votes.find(v => v.candidate === r.candidate)?.count ?? 0;
+                    const now = Math.floor(target * shares[i] / shareSum);
+                    return { candidate: r.candidate, count: Math.min(r.votes, Math.max(before, now)) };
+                });
+                const ranked = [...votes].sort((a, c) => c.count - a.count);
+                const counted = votes.reduce((sum, v) => sum + v.count, 0);
+                return {
+                    reporting: counted > 0,
+                    complete,
+                    counted,
+                    votes: ranked,
+                    leader: counted > 0 ? ranked[0].candidate : null,
+                    margin: counted > 0 && ranked[1] ? (ranked[0].count - ranked[1].count) / counted : 1
+                };
+            }
+
+            const nameOf = pk => cands.find(c => c.candidate === pk)?.last_name ?? "Other";
+            const colorOf = pk => PROPS.CANDIDATES.get(String(pk))?.color_hex ?? "#ccc";
+
+            function sidebar() {
+                const state = cfg.states_json.find(s => s.fields.abbr === activeAbbr);
+                const snap = state && snapshots[state.pk];
+                if (!state) return;
+                let html = `<h3>${state.fields.name}</h3>`;
+                if (!snap || !snap.reporting) {
+                    html += "<p>No votes counted yet.</p>";
+                } else {
+                    const total = cfg.final_state_results.find(r => r.state === state.pk).total_votes_final;
+                    html += snap.complete
+                        ? `<p style="font-weight:bold;">Count complete: ${nameOf(snap.leader)} <span style="color:green">&#10003;</span></p>`
+                        : `<p>${(100 * snap.counted / total).toFixed(1)}% counted</p>`;
+                    html += `<table style="width:100%; font-size:0.9em;">` + snap.votes.map(v => `
+                        <tr>
+                          <td><div style="width:10px; height:10px; border-radius:30%; background-color:${colorOf(v.candidate)};"></div></td>
+                          <td>${nameOf(v.candidate)}</td>
+                          <td style="text-align:right;">${formatNumbers(v.count)}</td>
+                          <td style="text-align:right; font-weight:bold;">${(100 * v.count / snap.counted).toFixed(1)}%</td>
+                        </tr>`).join("") + "</table>";
+                    if (snap.votes[1]) {
+                        html += `<p style="font-size:0.8em; font-style:italic;">Lead: +${formatNumbers(snap.votes[0].count - snap.votes[1].count)} votes</p>`;
+                    }
+                }
+                $("#state_result").html(html);
+            }
+
+            // What is mathematically settled, given the votes still uncounted?
+            function decide(ranked, counted) {
+                const left = nationalTotal - counted;
+                const [first, second, third] = ranked;
+                if (firstRound) {
+                    if (first.count * 2 > nationalTotal) {
+                        return { winner: first.candidate, text: `${nameOf(first.candidate)} wins in the first round` };
+                    }
+                    if ((first.count + left) * 2 <= nationalTotal) {
+                        const set = !third || second.count > third.count + left;
+                        return { text: set
+                            ? `Runoff: ${nameOf(first.candidate)} vs. ${nameOf(second.candidate)}`
+                            : "There will be a second round" };
+                    }
+                } else if (!second || first.count - second.count > left) {
+                    return { winner: first.candidate, text: `${nameOf(first.candidate)} is mathematically elected` };
+                }
+                return null;
+            }
+
+            function loop() {
+                if (isPaused) return;
+                if (tickRate === 0) time = LAST_COUNT;
+
+                const totals = {};
+                cands.forEach(c => { totals[c.candidate] = 0; });
+                const styles = {};
+                let counted = 0, done = 0;
+
+                cfg.final_state_results.forEach(st => {
+                    const state = stateMap.get(String(st.state));
+                    const snap = snapshot(st, state.poll_closing_time);
+                    snapshots[st.state] = snap;
+                    counted += snap.counted;
+                    snap.votes.forEach(v => { totals[v.candidate] += v.count; });
+                    if (snap.complete) done++;
+                    styles[state.abbr] = !snap.reporting ? blank() : {
+                        fill: colorOf(snap.leader),
+                        "fill-opacity": snap.complete ? cfg.stateOpacity
+                            : Math.min(cfg.stateOpacity, 0.3 + snap.margin * 4.5)
+                    };
+                });
+
+                const ranked = cands.map(c => ({ candidate: c.candidate, count: totals[c.candidate] }))
+                    .sort((a, b) => b.count - a.count);
+
+                $("#top_bar_list").html(ranked.map(r => `
+                    <li>
+                      <span style="color:${colorOf(r.candidate)}; background-color:${colorOf(r.candidate)}">--</span>
+                      ${nameOf(r.candidate)}: ${counted ? (100 * r.count / counted).toFixed(1) : "0.0"}%
+                    </li>`).join(""));
+
+                const result = counted ? decide(ranked, counted) : null;
+                if (result) verdict = result.text;
+
+                const finished = done === cfg.final_state_results.length;
+                const pct = finished ? "100.0" : Math.min(99.9, 100 * counted / nationalTotal).toFixed(1);
+                $("#progress_text").html(`${clock(time)} · ${pct}% counted`
+                    + (verdict ? `<br/><b>${verdict}</b>` : ""));
+
+                const map = $("#map_container").data("plugin-usmap");
+                if (map) {
+                    map.options.stateSpecificStyles = styles;
+                    map.options.stateSpecificHoverStyles = styles;
+                    for (const abbr in styles) map.stateShapes[abbr]?.attr(styles[abbr]);
+                }
+                if (activeAbbr) sidebar();
+
+                // In the runoff, pause and announce the winner once it is certain.
+                if (!announced && !firstRound && result?.winner && !finished && tickRate !== 0) {
+                    announced = true;
+                    isPaused = true;
+                    clearTimeout(window.results_timeout);
+                    $("#pause_play_btn").text("PLAY");
+                    cfg.WinPopup ??= "You have won the election. Click OK to watch the rest of the count, or skip to the final results.";
+                    cfg.LosePopup ??= "You have lost the election. Click OK to watch the rest of the count, or skip to the final results.";
+                    showOutcomePopup(cfg.election_id, [{ candidate: result.winner }]);
+                    $("#election_night_window #ok_button").click(() => {
+                        $("#election_night_overlay, #election_night_window").remove();
+                        isPaused = false;
+                        $("#pause_play_btn").text("PAUSE");
+                        schedule(tickRate);
+                    });
+                    $("#overlay_result_button").click(() => {
+                        $("#election_night_overlay, #election_night_window").remove();
+                        $("#final_result_button").click();
+                    });
+                    return;
+                }
+
+                if (finished) {
+                    handleFinalResults(500);
+                } else {
+                    schedule(tickRate);
+                }
+            }
+
+            // no intro popup in the second round: start counting straight away
+            if (!firstRound) {
+                $("#election_night_overlay, #election_night_window").remove();
+                started = true;
+                loop();
+            }
+        };
+    })();
+    // ================= END DYNAMIC ELECTION NIGHT (DIRECT VOTE) =================
+
+    // ===================== TWO-ROUND DIRECT ELECTION =====================
+
+    campaignTrail_temp.WinPopup = "...and the heavens reply with glory.";
+    campaignTrail_temp.LosePopup = "...and the heavens stay quiet.";
+
+    // How many questions are answered before the first round is counted.
+    const ROUND_1_QUESTIONS = 28;
+
+    // Share of each eliminated candidate's support that moves to each finalist:
+    // RUNOFF_TRANSFERS[eliminated][finalist]. Whatever is left over abstains.
+    // 77 = Lula, 78 = PL, 79 = Centrao, 80 = Irrelevant Left.
+    // These are placeholder values - tune them.
+    const RUNOFF_TRANSFERS = {
+        77: { 78: 0.05, 79: 0.30, 80: 0.98 },
+        78: { 77: 0.05, 79: 0.40, 80: 0.00 },
+        79: { 77: 0.45, 78: 0.45, 80: 0.05 },
+        80: { 77: 0.90, 78: 0.02, 79: 0.05 }
     };
 
-    function triggerRound1ElectionNight() {
+    // The game ends after however many questions actually exist.
+    const TOTAL_QUESTIONS = Math.min(35, campaignTrail_temp.questions_json.length);
+    campaignTrail_temp.global_parameter_json[0].fields.question_count = TOTAL_QUESTIONS;
 
-    campaignTrail_temp.final_state_results = A(1);
+    let electionRound = 1;
+    let roundOneCounting = false;
+    const originalNextQuestion = nextQuestion;
 
-    electionNight();
-
-    function attachRunoffHandler() {
-        $("#final_result_button, #overlay_result_button")
-        .off("click")
-        .on("click", onRound1Finish);
-    }
-
-    attachRunoffHandler();
-
-    const observer = new MutationObserver(() => {
-        attachRunoffHandler();
-    });
-    observer.observe(document.getElementById("game_window"), { childList: true, subtree: true });
-    }
-
-    function onRound1Finish() {
-    clearTimeout(window.results_timeout);
-    $("#map_footer").html("<i>Processing results, wait one moment...</i>");
-
-    handleFinalResults(500);
-
-    const totalVotes = campaignTrail_temp.final_overall_results.reduce((sum, f) => sum + f.popular_votes, 0);
-    const sorted = [...campaignTrail_temp.final_overall_results].sort((a, b) => b.popular_votes - a.popular_votes);
-
-    const winner = sorted[0];
-    const runnerUp = sorted[1];
-    const winnerPct = totalVotes > 0 ? (winner.popular_votes / totalVotes) * 100 : 0;
-
-    const playerPk = campaignTrail_temp.candidate_id;
-    const playerInRunoff = (winner.candidate === playerPk || runnerUp.candidate === playerPk);
-
-    if (winnerPct > 50.0 || !playerInRunoff) {
-
-        m();
-    } else {
-
-        isRunoffTriggered = true;
-        runoffOpponentId = (winner.candidate === playerPk) ? runnerUp.candidate : winner.candidate;
-
-        campaignTrail_temp.opponents_list = [runoffOpponentId];
-
-        campaignTrail_temp.candidate_state_multiplier_json.forEach((item) => {
-        if (item.fields.candidate !== playerPk && item.fields.candidate !== runoffOpponentId) {
-            item.fields.state_multiplier = 0;
+    nextQuestion = function () {
+        if (roundOneCounting) return false;
+        const lastOfRoundOne = Math.min(ROUND_1_QUESTIONS, TOTAL_QUESTIONS) - 1;
+        // ">=" also covers a visit or branch that jumps past the exact index
+        if (electionRound === 1 && campaignTrail_temp.question_number >= lastOfRoundOne) {
+            startRoundOneNight();
+            return false;
         }
+        return originalNextQuestion();
+    };
+
+    function startRoundOneNight() {
+        roundOneCounting = true;
+        campaignTrail_temp.final_state_results = A(1);
+        campaignTrail_temp.en_first_round = true;
+        electionNight();
+
+        $("#election_night_content p").text(
+            "The first round is being counted. Pray to God, Luiz");
+        $("#final_result_button")
+            .text("Go to Results")
+            .off("click")
+            .on("click", finishRoundOne);
+    }
+
+    function finishRoundOne() {
+        clearTimeout(window.results_timeout);
+        campaignTrail_temp.en_first_round = false;
+        handleFinalResults(500);
+
+        const results = [...campaignTrail_temp.final_overall_results]
+            .sort((a, b) => b.popular_votes - a.popular_votes);
+        const total = results.reduce((sum, r) => sum + r.popular_votes, 0);
+        const playerPk = campaignTrail_temp.candidate_id;
+        const finalists = [results[0].candidate, results[1].candidate];
+
+        roundOneCounting = false;
+        electionRound = 2;
+
+        // Outright winner, or the player was eliminated: round one is the final result.
+        if (results[0].popular_votes * 2 > total || !finalists.includes(playerPk)) {
+            m();
+            return;
+        }
+
+        transferSupport(finalists, results.map(r => r.candidate));
+        campaignTrail_temp.opponents_list = finalists.filter(pk => pk !== playerPk);
+        showRunoffAnnouncement(results, total, finalists);
+    }
+
+    function transferSupport(finalists, allCandidates) {
+        const rows = campaignTrail_temp.candidate_state_multiplier_json;
+        const find = (cand, state) => rows.find(
+            r => r.fields.candidate === cand && r.fields.state === state);
+
+        allCandidates.filter(pk => !finalists.includes(pk)).forEach(loser => {
+            rows.filter(r => r.fields.candidate === loser).forEach(r => {
+                finalists.forEach(finalist => {
+                    const target = find(finalist, r.fields.state);
+                    const share = RUNOFF_TRANSFERS[loser]?.[finalist] ?? 0;
+                    if (target) target.fields.state_multiplier += r.fields.state_multiplier * share;
+                });
+            });
         });
-
-        campaignTrail_temp.question_number++;
-
-        originalNextQuestion();
     }
+
+    function showRunoffAnnouncement(results, total, finalists) {
+        const name = pk => {
+            const f = campaignTrail_temp.candidate_json.find(c => c.pk === pk).fields;
+            return `${f.first_name} ${f.last_name}`.trim();
+        };
+        const lines = results.map(r =>
+            `${name(r.candidate)}: ${(100 * r.popular_votes / total).toFixed(1)}%`);
+        const summary = `${name(finalists[0])} and ${name(finalists[1])} advance to the second round.`;
+
+        $("#game_window").append(`
+            <div class="overlay" id="runoff_overlay"></div>
+            <div class="overlay_window" id="runoff_window">
+                <div class="overlay_window_content">
+                    <h3>Second Round</h3>
+                    <p>${lines.join("<br>")}</p>
+                    <p>${summary}</p>
+                </div>
+                <div class="overlay_buttons"><button id="runoff_button">Continue</button></div>
+            </div>`);
+        $("#runoff_button").one("click", () => {
+            $("#runoff_overlay, #runoff_window").remove();
+            showRunoffAdvisor(name(finalists.find(pk => pk !== campaignTrail_temp.candidate_id)));
+        });
     }
+
+    function showRunoffAdvisor(opponent) {
+        const advisor = PROPS.ELECTIONS.get(String(campaignTrail_temp.election_id)).advisor_url;
+        // Edit this text to change what the advisor says.
+        const message = `The second round is being counted. You look upon the heavens... `;
+
+        $("#game_window").append(`
+            <div class="overlay" id="runoff_advisor_overlay"></div>
+            <div class="overlay_window" id="runoff_advisor_window">
+                <div class="overlay_window_content">
+                    <h3>Advisor Feedback</h3>
+                    <img src="${advisor}" width="208" height="128"/>
+                    <p>${message}</p>
+                </div>
+                <div class="overlay_buttons"><button id="runoff_advisor_button">OK</button></div>
+            </div>`);
+        $("#runoff_advisor_button").one("click", () => {
+            $("#runoff_advisor_overlay, #runoff_advisor_window").remove();
+            // drop the election night screen so the poll map is rebuilt in round two
+            $("#main_content_area").remove();
+            originalNextQuestion();
+        });
+    }
+    // =================== END TWO-ROUND DIRECT ELECTION ===================
 
     var Wins = 0;
     var Pop = 0;
@@ -8678,7 +8719,13 @@ campaignTrail_temp.cyoa = true;
 
     cyoAdventure = function(a) {
         ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length-1];
+        // answer swap CYOA here
+        if (Pop >= 1 && PolPos >= 1) {
+            answerSwapper(13110, 13124, true);
+        }
+
         e.noCounter += 1
+
         refreshSurrogates()
 
     }
@@ -8804,9 +8851,9 @@ campaignTrail_temp.cyoa = true;
 
     var pictureDict2 = {
         0: "https://file.garden/axRfJYEQnHvb1n8I/image.psd(29).png",
-        1: "https://files.catbox.moe/o4aqnv.png",
-        2: "https://files.catbox.moe/qfse20.png",
-        3: "https://files.catbox.moe/pbe279.png"
+        1: "https://file.garden/axRfJYEQnHvb1n8I/dir2.png",
+        2: "https://file.garden/axRfJYEQnHvb1n8I/dir3.png",
+        3: "https://file.garden/axRfJYEQnHvb1n8I/dir4.png"
     };
 
     function openSurrogates() {
@@ -8830,6 +8877,54 @@ campaignTrail_temp.cyoa = true;
             const qpic = document.createElement('img');
             if(e.noCounter == 16){
                 qpic.src = "https://i.imgur.com/9YJRBAm.png";
+
+    // [JETS_CYOA_VARIABLE_EFFECTS_START]
+    // +1 Wins
+    if ([13119, 13124].includes(ans)) {
+        Wins += 1;
+    }
+
+    // +1 Pop
+    if ([13119, 13124, 3393].includes(ans)) {
+        Pop += 1;
+    }
+
+    // +1 Left
+    if (ans == 3405) {
+        Left += 1;
+    }
+
+    // +1 PolPos
+    if (ans == 3405) {
+        PolPos += 1;
+    }
+
+    // -1 Left
+    if ([3407, 3406, 13103, 13107].includes(ans)) {
+        Left -= 1;
+    }
+
+    // -1 PolPos
+    if (ans == 3407) {
+        PolPos -= 1;
+    }
+
+    // -1 Pop
+    if (ans == 13103) {
+        Pop -= 1;
+    }
+
+    // +1 Econ
+    if (ans == 13105) {
+        Econ += 1;
+    }
+
+    // -1 Wins
+    if (ans == 13107) {
+        Wins -= 1;
+    }
+    // [JETS_CYOA_VARIABLE_EFFECTS_END]
+
             }
             else{
                 qpic.src = pictureDict2[e.noCounter];
@@ -9188,6 +9283,113 @@ campaignTrail_temp.cyoa = true;
     }
 
     window.setInterval(changechart, 200);
+
+function ctsAchievement(achievement, difficultyChecker = true){
+    if ((difficultyChecker && campaignTrail_temp.difficulty_level_multiplier<=1)||!difficultyChecker)
+        if(campaignTrail_temp.CTS){
+        unlockAchievement(achievement);
+    }
+}
+
+function unlockAchievement(name) {
+  const ach = findAchievementByName(name);
+
+  if (ach == null) {
+    console.log("There is no achievement with the name '" + name + "'");
+    return;
+  }
+
+  if (cheatsActive && ach.cannotBeCheated) {
+    console.log(`Would unlock '${name}' but won't because cheating!`);
+    return;
+  }
+
+  if (unlockedAch[name] == null) {
+    //alert("ACHIEVEMENT UNLOCKED: " + name);
+  }
+
+  showAchievement(name);
+  unlockedAch[name] = ach;
+  localStorage.setItem("unlockedAch", JSON.stringify(unlockedAch));
+  addAllAchievements();
+}
+
+function showAchievement(achievementKey) {
+  const achievement = campaignTrail_temp.achievements[achievementKey];
+ 	if (achievementKey == "Kenosis<br>⠀") {
+   var sound = new Audio('YOUR_SOUND_URL');
+   sound.volume = 0.3;
+   sound.play();
+ }
+
+  const box = document.createElement('div');
+  box.style.position = 'fixed';
+  box.style.right = '20px';
+  box.style.backgroundColor = '#FFFFFF';
+  box.style.color = 'white';
+  box.style.width = '250px';
+  box.style.height = '110px';
+  box.style.textAlign = 'center';
+  box.style.padding = '10px 10px';
+  box.style.borderRadius = '8px';
+  box.style.fontSize = '18px';
+  box.style.boxShadow = '0 4px 8px rgba(0, 0, 0, 0.2)';
+  box.style.opacity = '0';
+  box.style.transition = 'opacity 1s ease-in-out';
+  box.style.zIndex = '1000';
+  box.style.display = 'flex';
+  box.style.alignItems = 'center';
+  box.style.gap = '15px';
+
+  box.style.backgroundImage = 'url("https://files.catbox.moe/u95i4x.png")';
+  box.style.backgroundPosition = 'center';
+  box.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.3)';
+
+  const existingBoxes = document.querySelectorAll('.achievement-popup');
+  const offset = existingBoxes.length * 132;
+  box.style.bottom = `${20 + offset}px`;
+
+  const img = document.createElement('img');
+  img.src = achievement.image;
+  img.alt = achievementKey;
+  img.style.width = '100px';
+  img.style.height = '100px';
+
+  const text = document.createElement('div');
+  const cleanedAchievementKey = achievementKey.replace('<br>⠀', '');
+  text.innerHTML = `<strong>${cleanedAchievementKey}</strong>`;
+  text.style.textAlign = 'center';
+  text.style.width = '100%';
+
+  box.appendChild(img);
+  box.appendChild(text);
+
+  box.classList.add('achievement-popup');
+
+  document.body.appendChild(box);
+
+  setTimeout(() => {
+    box.style.opacity = '1';
+  }, 10);
+
+  setTimeout(() => {
+    box.style.opacity = '0';
+    box.addEventListener('transitionend', () => {
+      box.remove();
+      adjustPopupPositions();
+    });
+  }, 4000);
+}
+
+function adjustPopupPositions() {
+    setTimeout(() => {
+        const boxes = document.querySelectorAll('.achievement-popup');
+        const gap = 300;
+        boxes.forEach((box, index) => {
+            box.style.bottom = `${20 + index * gap}px`;
+        });
+    }, 10);
+}
 //#endcode
 
 campaignTrail_temp.jet_data = [{
@@ -9240,7 +9442,139 @@ campaignTrail_temp.jet_data = [{
         }
     },
     "endings_enabled": true,
-    "player_candidate": 77
+    "player_candidate": 77,
+    "cyoa_variable_effects": {
+        "13121": {
+            "id": 13121,
+            "answer": 13119,
+            "variable": "Wins",
+            "operation": "add",
+            "amount": 1
+        },
+        "13122": {
+            "id": 13122,
+            "answer": 13119,
+            "variable": "Pop",
+            "operation": "add",
+            "amount": 1
+        },
+        "13126": {
+            "id": 13126,
+            "answer": 13124,
+            "variable": "Wins",
+            "operation": "add",
+            "amount": 1
+        },
+        "13127": {
+            "id": 13127,
+            "answer": 13124,
+            "variable": "Pop",
+            "operation": "add",
+            "amount": 1
+        },
+        "13129": {
+            "id": 13129,
+            "answer": 3405,
+            "variable": "Left",
+            "operation": "add",
+            "amount": 1
+        },
+        "13130": {
+            "id": 13130,
+            "answer": 3405,
+            "variable": "PolPos",
+            "operation": "add",
+            "amount": 1
+        },
+        "13132": {
+            "id": 13132,
+            "answer": 3407,
+            "variable": "Left",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13133": {
+            "id": 13133,
+            "answer": 3406,
+            "variable": "Left",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13134": {
+            "id": 13134,
+            "answer": 3407,
+            "variable": "PolPos",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13135": {
+            "id": 13135,
+            "answer": 3393,
+            "variable": "Pop",
+            "operation": "add",
+            "amount": 1
+        },
+        "13137": {
+            "id": 13137,
+            "answer": 13103,
+            "variable": "Pop",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13139": {
+            "id": 13139,
+            "answer": 13103,
+            "variable": "Left",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13140": {
+            "id": 13140,
+            "answer": 13105,
+            "variable": "Econ",
+            "operation": "add",
+            "amount": 1
+        },
+        "13141": {
+            "id": 13141,
+            "answer": 13107,
+            "variable": "Wins",
+            "operation": "subtract",
+            "amount": 1
+        },
+        "13142": {
+            "id": 13142,
+            "answer": 13107,
+            "variable": "Left",
+            "operation": "subtract",
+            "amount": 1
+        }
+    },
+    "cyoa_answer_swaps": {
+        "1798706664859": {
+            "id": 1798706664859,
+            "conditions": [
+                {
+                    "variable": "Pop",
+                    "comparator": ">=",
+                    "value": 1
+                },
+                {
+                    "variable": "PolPos",
+                    "comparator": ">=",
+                    "value": 1
+                }
+            ],
+            "swaps": [
+                {
+                    "pk1": 13110,
+                    "pk2": 13124,
+                    "takeEffects": true
+                }
+            ],
+            "conditionOperator": "AND"
+        }
+    }
 }
 ]
 
