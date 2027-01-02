@@ -17,7 +17,7 @@ campaignTrail_temp.questions_json = [
         "pk": 369,
         "fields": {
             "priority": 1,
-            "description": "Agribusiness has long been considered the country's most important economic sector, even though it employs fewer and fewer people. Large latifundiários have long opposed any attempt at land reform and have always complained that this year's subsidies didn't meet their needs. We all know they usually use this money to maintain power, but we can't do much with the BBB people keeping us in check. The agro people are expecting a new, bulky Plano Safra that goes only to them, but we might have an opportunity to strengthen familiar agriculture with their own Plano Safra. What do you wish to do?",
+            "description": "Agribusiness has long been considered the country's most important economic sector, even though it employs fewer and fewer people. Large latifundiários have long opposed any attempt at land reform and have always complained that this year's subsidies didn't meet their needs. We all know they usually use this money to maintain power, but we can't do much with the BBB people keeping us in check. The agro people are expecting a new, bulky Plano Safra that goes only to them, but we might have an opportunity to strengthen family farming with their own Plano Safra. What do you wish to do?",
             "likelihood": 1
         }
     },
@@ -729,7 +729,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3405,
         "fields": {
             "question": 369,
-            "description": "Familiar agriculture literally feeds this nation, while the agro just keeps stealing land. Get a huge chunk of money allocated to these small farmers."
+            "description": "Familiar agriculture is what keeps everyone in this nation alive. They literally feed us. Give them the largest chunk of cash they've ever seen and give the agro people a smaller amount than last year. They've grown too greedy"
         }
     },
     {
@@ -737,7 +737,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3406,
         "fields": {
             "question": 369,
-            "description": "We need to be balanced, you know. Get the biggest chunk of the pie to the agro boys, enough to keep them happy, but give a decent size to those who feed us."
+            "description": "The agro boys, well, they are the most important sector of the economy but, you know what Maria da Conceição said: \"you can't eat GDP.\" Give them a good amount of cash, but also give the same to small farmers. "
         }
     },
     {
@@ -745,7 +745,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3407,
         "fields": {
             "question": 369,
-            "description": "Do you think I want to get impeached? Get those people all the money they need and give whatever's left to the small farmers."
+            "description": "Those rural workers, the true workers, the small farmers, they really deserve the world. However, our hands are tied when it comes to their stuff. Give the agro boys all they want and give whatever's left for the small ones."
         }
     },
     {
@@ -6954,7 +6954,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 3406,
             "candidate": 77,
-            "answer_feedback": "Ignoring Clinton is a good idea, and the rest of this strategy establishes your conservative bona fides. It could be interesting."
+            "answer_feedback": "A balancing act is always well received by most. The agro boys liked the deal, they still got the largest chunk after all. \"You know how these people are,\" Fávaro says as you sign their new, fancy deal. As for the small farmers, they're happy with what they get. They're grateful you even thought about them. "
         }
     },
     {
@@ -6963,7 +6963,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 3407,
             "candidate": 77,
-            "answer_feedback": "It is risky to run an overtly negative campaign after the recent Clinton-Gingrich battles. It might be better to focus on your own plans for government."
+            "answer_feedback": "\"Good deal, sir,\" say the agro people surrounding your table while you sign a huge increase in their Plano Safra. \"We'll make sure to reward you.\" When the plan for small farmers comes, it's a pitiful amount. Barely enough for the nearly four million people working on these farms. The MST questions if you finally fully sold yourself to the agro. Maybe you have. It's none of their business anyways."
         }
     },
     {
@@ -8900,7 +8900,7 @@ campaignTrail_temp.cyoa = true;
     }
 
     // -1 Left
-    if ([3407, 3406, 13103, 13107].includes(ans)) {
+    if ([3407, 13103, 13107].includes(ans)) {
         Left -= 1;
     }
 
@@ -9489,13 +9489,6 @@ campaignTrail_temp.jet_data = [{
         "13132": {
             "id": 13132,
             "answer": 3407,
-            "variable": "Left",
-            "operation": "subtract",
-            "amount": 1
-        },
-        "13133": {
-            "id": 13133,
-            "answer": 3406,
             "variable": "Left",
             "operation": "subtract",
             "amount": 1

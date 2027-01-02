@@ -927,16 +927,15 @@ function setupMusicPlayer() {
   if (document.getElementById("player")) return;
 
   const defaultSongs = [
-    ["É Lula de Novo", "Lula 2006", "https://i1.sndcdn.com/artworks-000358367157-zp3sca-t500x500.jpg", "https://file.garden/axRfJYEQnHvb1n8I/Vinheta%20de%20Abertura%20(Lula%202006)%20-%20dpx%20M%C3%BAsica%20Original.mp3"],
-    ["Brasil", "Cazuza", "https://cdn-images.dzcdn.net/images/cover/b3421c83bafa3634fa7ce3475cb895e0/1900x1900-000000-80-0-0.jpg", "https://file.garden/axRfJYEQnHvb1n8I/Cazuza%20-%20Brasil%20-%20Cazuza.mp3"],
-    ["Na Hora do Almoço", "Belchior", "https://cdn-images.dzcdn.net/images/cover/5a4c2893db820c88711d17320c6150b6/1900x1900-000000-80-0-0.jpg", "https://file.garden/axRfJYEQnHvb1n8I/Na%20hora%20do%20almo%C3%A7o%20-%20Belchior.mp3"],
-    ["Sim", "Cartola", "https://i.scdn.co/image/ab67616d0000b273d268ed273ecb218724d32c45", "https://file.garden/axRfJYEQnHvb1n8I/Cartola%20-%20Sim%20-%20Socartola.mp3"],
-    ["Saudosa Maloca", "Adoriran Barbosa", "https://m.media-amazon.com/images/I/51RwObrYSZS._UXNaN_FMjpg_QL85_.jpg", "https://file.garden/axRfJYEQnHvb1n8I/Saudosa%20Maloca%20Adoniran%20Barbosa%20-%20Adoniran%20Barbosa.mp3"],
+    ["Brasil", "Gal Gosta", "https://i.scdn.co/image/ab67616d0000b273b09cd09787c642144ec947d2", "https://file.garden/axRfJYEQnHvb1n8I/Brasil%20-%20Gal%20Costa%20-%20Universo%20MPB.mp3"],
+    ["Capítulo 4, Versículo 3", "Racionais MC's", "https://i.scdn.co/image/ab67616d0000b273dc04f429698834d0736ddb0a", "https://file.garden/axRfJYEQnHvb1n8I/Capi%CC%81tulo%204%2C%20Versi%CC%81culo%203%20-%20Racionais%20MC's.mp3"],
     ["Jesus Cristo", "Maria Bethânia", "https://i.scdn.co/image/ab67616d0000b2730e8e800d44e2f453d47474d6", "https://file.garden/axRfJYEQnHvb1n8I/Jesus%20Cristo%20-%20Maria%20Bethania.mp3"],
     ["Maria, Maria", "Elis Regina", "https://i.scdn.co/image/ab67616d0000b2736c478a7442fbce2cb88dd4c3", "https://file.garden/axRfJYEQnHvb1n8I/Maria%2C%20Maria%20-%20Elis%20Regina.mp3"],
-    ["Mulheres de Atenas", "Chico Buarque", "https://i.scdn.co/image/ab67616d0000b2732a28c73dcbb11af1cd886e1a", "https://file.garden/axRfJYEQnHvb1n8I/Mulheres%20De%20Atenas%20-%20Chico%20Buarque.mp3"],
-    ["Sangue Latino", "Secos & Molhados", "https://i.scdn.co/image/ab67616d0000b2739f0e7b0974da507e8289db25", "https://file.garden/axRfJYEQnHvb1n8I/Sangue%20Latino%20(Remasterizado)%20-%20Secos%20%26%20Molhados.mp3"],
-    ["Hino Nacional Brasileiro", "Fafá de Belém", "https://upload.wikimedia.org/wikipedia/pt/3/34/Capa_de_Aprendizes_da_Esperan%C3%A7a.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original", "https://file.garden/axRfJYEQnHvb1n8I/Faf%C3%A1%20de%20Bel%C3%A9m%20-%20Hino%20Nacional%20Brasileiro%20(%C3%81lbum%20%EF%BC%82Aprendizes%20da%20Esperan%C3%A7a)%20%5B%C3%81udio%20Oficial%5D%20-%20MPB%20%EF%BC%9A%EF%BC%9A%20As%20Melhores!.mp3"],
+    ["Vossa Excelência", "Titãs", "https://akamai.sscdn.co/uploadfile/letras/albuns/a/e/b/3/176261442422366.jpg", "https://file.garden/axRfJYEQnHvb1n8I/Tit%C3%A3s%20-%20Vossa%20Excel%C3%AAncia%20(Pseudo%20V%C3%ADdeo)%20-%20TitasVEVO.mp3"],
+    ["Divina Comédia Humana", "Belchior", "https://i.scdn.co/image/ab67616d0000b273d061206583f9a5bf99369070", "https://file.garden/axRfJYEQnHvb1n8I/Belchior%20-%20Divina%20Comedia%20Humana%20-%20Brasilidades%20Movieplay.mp3"],
+    ["Como Nossos Pais", "Elis Regina", "https://i.scdn.co/image/ab67616d0000b27355d847d37a888e06ebaa039b", "https://file.garden/axRfJYEQnHvb1n8I/Como%20Nossos%20Pais%20(Remastered%202006)%20-%20Elis%20Regina.mp3"],
+    ["Geni e o Zepelim", "Chico Buarque", "https://i.scdn.co/image/ab67616d0000b273053be57629ca9823e50f1eea", "https://file.garden/axRfJYEQnHvb1n8I/Geni%20E%20O%20Zepelim%20-%20Chico%20Buarque.mp3"],
+    ["Ideologia", "Cazuza", "https://www.politize.com.br/wp-content/uploads/2024/07/img_612e61fcd17b6octet-stream.octet-stream", "https://file.garden/axRfJYEQnHvb1n8I/Cazuza%20-%20Ideologia%20-%20Cazuza.mp3"],
   ];
 
   if (activePlaylist.songs.length === 0) {
@@ -1680,20 +1679,20 @@ setupMusicPlayer();
                   {searchString: "STF", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(25).png><br>The eleven presidents."},
                   {searchString: "Constitution", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(26).png><br>Made for the people, in a country built against them."},
                   {searchString: "Xandão", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(34).png><br>Temer's blessing-in-disguise."},
-                  {searchString: "Dom João VI", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(36).png><br>\"The only one that tricked me.\""},
                   {searchString: "Mauro Cid", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(36)(1).png><br>Judas or Peter, no one is quite certain."},
                   {searchString: "Jango", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(36)(2).png><br>Hero and cautionary tale."},
 
                 // Q2
                   {searchString: "Agribusiness", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd.png><br>Slaveowners, but with a fancy lable."},
                   {searchString: "agro boys", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd.png><br>Slaveowners, but with a fancy lable."},
+                  {searchString: "MST", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/MST.png><br>The Landless Rural Workers' Movement. They still fight the good fight for agrarian reform. They'll never get it "},
                   {searchString: "BBB people", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/wawa.png><br>The Bullet, Bible, and Bull caucus. Responsible for keeping this nation feudal."},
                   {searchString: "Plano Safra", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(2).png><br>Economic subsidies to farmers. Keeps the economy running."},
                   {searchString: "Fávaro", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(4).png><br>Carlos Fávaro (PSD/MT), Minister of Agriculture. One of the Centrão's guys and a soy boy."},
                   {searchString: "Centrão", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/image.psd(5).png><br>A miracle of political engineering. The blob of the coronels. The true kingmakers."},
 
                // Q3
-                  {searchString: "Bolsa Família", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/BolsaFamilia.png><br><i>Family Allowance</i>. A government program you created that helps the poorest people in the country."},
+                  {searchString: "Bolsa Família", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/BolsaFamilia.png><br>Family Allowance. A government program you created that helps the poorest people in the country."},
                   {searchString: "reais", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Real.png><br>Fernando Henrique Cardoso's masterpiece. A dollar is worth around five reais."},   
                   {searchString: "banks", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Bancos.png><br>A cartel of five institutions that had been cemented into the nation's core since the 90s. <b><i>Don't fuck with them.</b></i>"},   
                   {searchString: "The people", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/People.png><br>You were one of them."},  
@@ -1702,8 +1701,8 @@ setupMusicPlayer();
             // Q4
                  {searchString: "Temer", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Temer.png><br>Judas."},
                  {searchString: "PEC", explanationText: "A <i>proposta de emenda constitucional</i> or a proposed constitutional amendment. Can be used for good and evil, like most things."},
-                 {searchString: "Haddad", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Haddad.png><br>Fernando Haddad (PT/SP), Minister of Finance. Ever since 2018, you can tell there's a flicker of distrust in his eyes. He shouldn't try anything, however. He's only politically alive because of you."},
-                 {searchString: "Erika", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Erika.png><br>Erika Hilton (PSOL/SP), federal deputy. One of the first trans women in Congress, a symbol of hope."}, 
+                 {searchString: "Haddad", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Haddad.png><br>Fernando Haddad (PT/SP), Minister of Finance. Ever since 2018, you can tell there's a flicker of distrust in his eyes. You can tell he is dead inside. Maybe he should've stayed in education; this isn't a ministry for the weak."},
+                 {searchString: "Erika", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/Erika.png><br>Erika Hilton (PSOL/SP), federal deputy. One of the first trans women in Congress. A symbol of hope in these dark times."}, 
                  {searchString: "PSOL", explanationText: "<img src=https://file.garden/axRfJYEQnHvb1n8I/PSOL.png><br>Split from us in the mid 2000s, further left than us, quickly becoming more popular."}, 
                 ];
 
